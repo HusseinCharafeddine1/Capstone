@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# InsureHealth Analytics Dashboard — Python Dependencies
+# Tested on Python 3.10 / 3.11 / 3.12
+# Deploy on Streamlit Community Cloud:
+#   1. Push this file + insurance_dashboard.py to a GitHub repo
+#   2. Go to share.streamlit.io → New app → select your repo
+#   3. Set "Main file path" to insurance_dashboard.py
+#   4. Click Deploy — Streamlit will install everything below automatically
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core dashboard framework ──────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Data manipulation ─────────────────────────────────────────────────────────
+pandas>=2.1.0
+numpy>=1.26.0
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+plotly>=5.20.0
+
+# ── Machine learning ──────────────────────────────────────────────────────────
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+lightgbm>=4.3.0
+catboost>=1.2.5
